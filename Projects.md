@@ -1,6 +1,3 @@
+# List of Current Projects
 
-## Current Projects
-
-## Completed Projects
-
-## Archived Projects
+# Archived Projects
