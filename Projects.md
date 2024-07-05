@@ -1,5 +1,7 @@
-# Current Projects
+# All Projects
 
-# Completed Projects
+## Current Projects
 
-# Archived Projects
+## Completed Projects
+
+## Archived Projects
