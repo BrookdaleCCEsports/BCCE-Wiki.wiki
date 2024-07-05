@@ -1,3 +1,3 @@
-# Recommended Tools and Technologies
+# Recommended Tools
 
 # Coding Standards
