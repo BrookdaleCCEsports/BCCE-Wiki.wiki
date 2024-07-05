@@ -1,7 +1,7 @@
 # Recommended Tools
 
 ## Version control
-- Git - Git is the industry standard when it comes to version control. You'll most likely be using this in your day job unless you're at like google or something.
+- Git is the industry standard when it comes to version control. You'll most likely be using this in your day job unless you're at like google or something.
 
 ## Text Editor / IDE (Integrated Development Environment)
 - Visual Studio Code - This Text editor is the most beginner friendly in our opinion. It has a extension based system so you can download what you need.
