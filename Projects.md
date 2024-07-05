@@ -1,4 +1,3 @@
-# All Projects
 
 ## Current Projects
 
