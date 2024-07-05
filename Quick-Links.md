@@ -1,0 +1,1 @@
+[home](https://github.com/BrookdaleCCEsports/BCCE-Wiki/wiki)
